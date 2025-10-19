@@ -150,10 +150,8 @@ input:focus, textarea:focus {
 .btn:hover {
     background: #375ac3;
 }
-
-/* comment submit button: pink */
 .btn.submit-btn, button.submit-btn {
-    background: #ff69b4; /* hotpink */
+    background: #ff69b4;
     color: #fff;
 }
 
@@ -161,7 +159,6 @@ input:focus, textarea:focus {
     background: #ff4fa8;
 }
 
-/* Make edit and delete buttons pink too */
 .btn.edit-btn, a.edit-btn, .edit-btn {
     background: #ff69b4;
     color: #fff;
@@ -178,16 +175,15 @@ input:focus, textarea:focus {
     background: #ff4fa8;
 }
 
-/* Redesigned comment form */
 .comment-form {
-    background: #fff;
-    padding: 18px;
-    border-radius: 10px;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
-    margin-top: 16px;
+    background: #ffd1e8 ; 
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(255,105,180,0.06);
+    margin-top: 12px;
 }
 .comment-form .form-row {
-    margin-bottom: 12px;
+    margin-bottom: 10px;
 }
 .comment-form label {
     display: block;
@@ -196,15 +192,18 @@ input:focus, textarea:focus {
     color: #333;
 }
 .comment-form input[type="text"], .comment-form textarea {
+    box-sizing: border-box;
     width: 100%;
-    padding: 10px 12px;
-    border-radius: 8px;
+    padding: 8px 10px;
+    border-radius: 6px;
     border: 1px solid #f3cbe0;
     background: #fff0f6; /* light pink */
-    font-size: 0.98rem;
+    font-size: 0.95rem;
+    line-height: 1.2;
 }
 .comment-form textarea {
-    min-height: 100px;
+    min-height: 80px;
+    resize: vertical;
 }
 .comment-form .form-actions {
     display: flex;
@@ -214,8 +213,9 @@ input:focus, textarea:focus {
 .comment-submit {
     background: linear-gradient(180deg, #ff8acb, #ff69b4);
     border: none;
-    padding: 10px 18px;
-    border-radius: 8px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 0.95rem;
 }
 .comment-clear {
     background: #f0f0f5;
@@ -223,18 +223,15 @@ input:focus, textarea:focus {
     border-radius: 8px;
 }
 
-/* Emoji styling — note: some platforms render colored emoji images which cannot be recolored by CSS */
 .emoji {
     font-size: 1.1em;
     margin-right: 6px;
-    /* Try to tint colored emoji on supporting platforms with filter; fallback to pink text color */
     color: #ff69b4;
-    filter: none; /* keep default on most platforms */
+    filter: none; 
     -webkit-filter: none;
     vertical-align: middle;
 }
 
-/* Push the design more pink across the form */
 .comment-form {
     border: 1px solid rgba(255,105,180,0.12);
 }
